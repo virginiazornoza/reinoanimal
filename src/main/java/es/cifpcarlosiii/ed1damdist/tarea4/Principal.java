@@ -20,7 +20,7 @@ Esquema de clases de reino-animal
 
         Mamifero mamifero = new Mamifero("Pintitas");
 
-        Perro toby = new Perro();
+        Perro toby = new Perro("Pinitas");
 
         Gato isidoro = new Gato("Pintitas");
         isidoro.pelos = 4;

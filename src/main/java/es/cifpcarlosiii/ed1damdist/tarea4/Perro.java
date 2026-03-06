@@ -2,6 +2,10 @@ package es.cifpcarlosiii.ed1damdist.tarea4;
 
 public class Perro extends Mamifero {
 
+    public Perro(String nombre) {
+        super(nombre);
+    }
+
     @Override
     void dormir() {
         System.out.println("El perro debe dormir en funcion del ejericio que realiza");
