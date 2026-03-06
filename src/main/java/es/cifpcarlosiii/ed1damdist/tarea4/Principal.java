@@ -1,7 +1,16 @@
-package paqAnimales;
+package es.cifpcarlosiii.ed1damdist.tarea4;
 
+/**
+ * Clase Principal, se usa para representar un esquema del reino animal.
+ * @autor Sergio Martínez Barreto
+ * @versión 1.0
+ */
 public class Principal {
 
+    /**
+     * Método principal de la aplicación, sin esté método la aplicación no funciona
+     * @param args (no utilizados)
+     */
     public static void main(String[] args) {
 
 /*
@@ -15,26 +24,37 @@ Esquema de clases de reino-animal
           Perro          Gato
 */
 
+        /**
+         * Variable del tipo animal
+         */
+        Animal animal = new Animal("Pintitas");
 
-        Animal ani = new Animal();
+        /**
+         * Variable del tipo mamifero
+         */
+        Mamifero mamifero = new Mamifero("Pintitas");
 
-        Mamifero mami = new Mamifero();
+        /**
+         * Variable del tipo perro
+         */
+        Perro toby = new Perro("Pinitas");
 
-        Perro toby = new Perro();
-
-        Gato isidoro = new Gato();
+        /**
+         * Variable del tipo gato
+         */
+        Gato isidoro = new Gato("Pintitas");
         isidoro.pelos = 4;
 
-        ani = isidoro;
+        animal = isidoro;
 
         Gato g;
-        g = (Gato) ani;
+        g = (Gato) animal;
         System.out.println("pelos de gato: " + g.pelos);
 
         Animal array[] = new Animal[4];
 
-        array[0] = ani;
-        array[1] = mami;
+        array[0] = animal;
+        array[1] = mamifero;
         array[2] = toby;
         array[3] = isidoro;
 
