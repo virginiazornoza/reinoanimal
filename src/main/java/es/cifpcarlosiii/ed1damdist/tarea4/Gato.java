@@ -4,6 +4,10 @@ public class Gato extends Mamifero {
 
     public int pelos;
 
+    public Gato(String nombre) {
+        super(nombre);
+    }
+
     @Override
     void dormir() {
         System.out.println("El gato se pasa todo el día durmiendo");
