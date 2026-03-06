@@ -1,7 +1,14 @@
-package paqAnimales;
+package es.cifpcarlosiii.ed1damdist.tarea4;
 
+/**
+ * Clase principal del proyecto que muestra la Herencia de la clase Animal al resto.
+ * @author virginiazornosa and Nuria.
+ */
 public class Principal {
-
+    /**
+     * Metodo principal que indica la ejecución del programa.
+     * @param args argumentos pasados por comandos
+     */
     public static void main(String[] args) {
 
 /*
@@ -16,25 +23,25 @@ Esquema de clases de reino-animal
 */
 
 
-        Animal ani = new Animal();
+        Animal animal = new Animal("animalillo");
 
-        Mamifero mami = new Mamifero();
+        Mamifero mamifero = new Mamifero("Mamif");
 
-        Perro toby = new Perro();
+        Perro toby = new Perro("Ray");
 
-        Gato isidoro = new Gato();
-        isidoro.pelos = 4;
+        Gato isidoro = new Gato("Donna");
+        isidoro.setPelos(4);
 
-        ani = isidoro;
+        animal = isidoro;
 
         Gato g;
-        g = (Gato) ani;
-        System.out.println("pelos de gato: " + g.pelos);
+        g = (Gato) animal;
+        System.out.println("pelos de gato: " + g.getPelos());
 
         Animal array[] = new Animal[4];
 
-        array[0] = ani;
-        array[1] = mami;
+        array[0] = animal;
+        array[1] = mamifero;
         array[2] = toby;
         array[3] = isidoro;
 
