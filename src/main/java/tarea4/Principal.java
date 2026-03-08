@@ -1,58 +1,61 @@
-package paqAnimales;
+package tarea4;
 
+/**
+ * Clase principal del proyecto, hace uso de las clases del reino animal
+ */
 public class Principal {
 
+    /**
+     * Metodo main
+     * @param args argumentos
+     */
     public static void main(String[] args) {
 
 /*
-Esquema de clases de reino-animal        
+Esquema de clases de reino-animal
                   Animal
                     |
                     |
                 Mamifero
                 /       \
-               /         \        
+               /         \
           Perro          Gato
 */
 
+        Animal animal = new Animal("Aguila");
 
-        Animal ani = new Animal();
+        Mamifero mamifero = new Mamifero("Lobo");
 
-        Mamifero mami = new Mamifero();
+        Perro toby = new Perro("Toby");
 
-        Perro toby = new Perro();
+        Gato isidoro = new Gato("Isidoro");
+        isidoro.setPelos(4);
 
-        Gato isidoro = new Gato();
-        isidoro.pelos = 4;
-
-        ani = isidoro;
+        animal = isidoro;
 
         Gato g;
-        g = (Gato) ani;
-        System.out.println("pelos de gato: " + g.pelos);
+        g = (Gato) animal;
+        System.out.println("pelos de gato: " + g.getPelos());
 
         Animal array[] = new Animal[4];
 
-        array[0] = ani;
-        array[1] = mami;
+        array[0] = animal;
+        array[1] = mamifero;
         array[2] = toby;
         array[3] = isidoro;
 
         for (int i = 0; i < array.length; i++) {
             if (array[i] instanceof Perro) {
                 System.out.println("El objeto " + i + " es un perro");
-
                 Perro p = (Perro) array[i];
                 p.ladrar();
             }
 
             if (array[i] instanceof Gato) {
                 System.out.println("El objeto " + i + " es un gato");
-
                 Gato anigato = (Gato) array[i];
                 anigato.maullar();
             }
         }
-
     }
 }
